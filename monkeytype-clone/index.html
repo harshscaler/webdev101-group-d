@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>TypeFlow - Typing Test</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>typeflow<span>.</span></h1>
+      <p>Test your typing speed</p>
+    </header>
+
+    <main>
+      <section class="settings">
+        <button class="time-option" data-time="15">15s</button>
+        <button class="time-option active" data-time="30">30s</button>
+        <button class="time-option" data-time="60">60s</button>
+      </section>
+
+      <section class="typing-area">
+        <div id="words">
+          The quick brown fox jumps over the lazy dog. Practice makes progress.
+        </div>
+
+        <input
+          type="text"
+          id="typing-input"
+          placeholder="Start typing here..."
+          autocomplete="off"
+        />
+      </section>
+
+      <section class="results">
+        <div>
+          <h2 id="wpm">0</h2>
+          <p>WPM</p>
+        </div>
+
+        <div>
+          <h2 id="accuracy">100%</h2>
+          <p>Accuracy</p>
+        </div>
+
+        <div>
+          <h2 id="timer">30</h2>
+          <p>Seconds</p>
+        </div>
+      </section>
+
+      <button id="restart">Restart Test</button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

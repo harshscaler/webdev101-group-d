@@ -1,0 +1,122 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #323437;
+  color: #d1d0c5;
+  font-family: monospace;
+  min-height: 100vh;
+  padding: 40px 10%;
+}
+
+/* Header */
+header {
+  margin-bottom: 100px;
+}
+
+header h1 {
+  font-size: 32px;
+  color: #e2b714;
+}
+
+header p {
+  color: #646669;
+  margin-top: 8px;
+}
+
+/* Main */
+main {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Settings */
+.settings {
+  margin-bottom: 30px;
+  display: flex;
+  gap: 15px;
+}
+
+button {
+  background: transparent;
+  border: none;
+  color: #646669;
+  font-family: inherit;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 8px 12px;
+}
+
+button:hover {
+  color: #e2b714;
+}
+
+/* Typing area */
+.typing-area {
+  margin-bottom: 50px;
+}
+
+#words {
+  font-size: 24px;
+  line-height: 1.8;
+  color: #646669;
+  margin-bottom: 30px;
+}
+
+#typing-input {
+  width: 100%;
+  padding: 15px;
+  background: #2c2e31;
+  border: 1px solid #646669;
+  border-radius: 6px;
+  color: #e2b714;
+  font-size: 18px;
+  outline: none;
+}
+
+#typing-input:focus {
+  border-color: #e2b714;
+}
+
+/* Results */
+.results {
+  display: flex;
+  gap: 80px;
+  margin-bottom: 40px;
+}
+
+.results h2 {
+  font-size: 32px;
+  color: #e2b714;
+}
+
+.results p {
+  color: #646669;
+  margin-top: 5px;
+}
+
+/* Restart */
+#restart {
+  border: 1px solid #646669;
+  border-radius: 6px;
+}
+
+#restart:hover {
+  border-color: #e2b714;
+}
+
+.correct {
+  color: #d1d0c5;
+}
+
+.incorrect {
+  color: #ca4754;
+  text-decoration: underline;
+}
+.time-option.active {
+  color: #e2b714;
+}
