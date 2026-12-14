@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .grand-parent {
+            border: 2px solid red;
+            width: 300px;
+            height: 300px;
+        }
+
+        .parent {
+            border: 2px solid green;
+            width: 200px;
+            height: 200px;
+        }
+
+        .child {
+            border: 2px solid blue;
+            width: 100px;
+            height: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="grand-parent">
+        Grand Parent
+        <div class="parent">
+            Parent
+            <div class="child">Child</div>
+        </div>
+    </div>
+
+
+
+    <script>
+        let grandParent = document.querySelector(".grand-parent");
+        let parent = document.querySelector(".parent");
+        let child = document.querySelector(".child");
+
+        grandParent.addEventListener("click", () => {
+            console.log("Grand Parent");
+        }, true)
+
+        parent.addEventListener("click", () => {
+            console.log("Parent");
+        }, true)
+
+        child.addEventListener("click", () => {
+            console.log("Child");
+        }, true)
+    </script>
+</body>
+
+</html>
