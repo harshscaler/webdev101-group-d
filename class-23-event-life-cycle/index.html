@@ -49,17 +49,22 @@
         let parent = document.querySelector(".parent");
         let child = document.querySelector(".child");
 
-        grandParent.addEventListener("click", () => {
+        grandParent.addEventListener("click", (event) => {
+              event.stopPropagation();
             console.log("Grand Parent");
-        }, true)
+        }, false)
 
-        parent.addEventListener("click", () => {
+        parent.addEventListener("click", (event) => {
+              event.stopPropagation();
             console.log("Parent");
-        }, true)
+        }, false)
 
-        child.addEventListener("click", () => {
+        child.addEventListener("click", (event) => {
+            // console.log(event);
+
+            event.stopPropagation();
             console.log("Child");
-        }, true)
+        }, false)
     </script>
 </body>
 
