@@ -1,59 +1,45 @@
 function getUserData() {
     return new Promise((resolve, reject) => {
-        console.log("Fetching user data...");
-        let gotUserData = true; // Simulating whether user data is available or not
         setTimeout(() => {
-            if (gotUserData) {
-                resolve({ name: "John Doe", age: 30 });
-            } else {
-                reject("User data not available");
-            }
+            const userData = {
+                name: "John Doe",
+                age: 30,
+                email: "john@gmail.com"
+            };
+            reject(userData);
         }, 2000);
-    });
+    }); 
 }
 
-function getUserDOB() {
-    return new Promise((resolve, reject) => {
-        console.log("Fetching user date of birth...");
-        let gotUserDOB = true; // Simulating whether user DOB is available or not
-        setTimeout(() => {
-            if (gotUserDOB) {
-                resolve({ dob: "1990-01-01" });
-            } else {
-                reject("User DOB not available");
-            }
-        }, 5000);
-    }
-    )
-}
+async function callGetUser() {
 
-async function fetchUserData() {
     try {
-        console.log(true, "Starting to fetch user data...");
-
-        const userData = await getUserData(); // 2sec
-
-        const userDOB = await getUserDOB(); // 5sec
-
-        console.log("Code after await");
-        console.log("User Data:", userData);
-        console.log("User DOB:", userDOB);
+        console.log("Fetching the user Details");
+    
+        let userData = await getUserData();
+    
+        console.log("Data fetched !!!!");
+        console.log(userData);
     } catch (error) {
-        console.error("Error:", error);
+        console.error(error);
     } finally {
-        console.log("Finished fetching user data.");
+        console.log("Fetching Completed")
     }
 }
-let a = fetchUserData();
-console.log(a);
+
+let asyncFunction = callGetUser();
+
+console.log(asyncFunction);
+// callGetUser();
 
 // getUserData()
 //     .then((userData) => {
 //         console.log("User Data:", userData);
+//         console.log("This is inside the 1st .then() block, which runs when the promise is resolved.");
+//         console.log("ST4");
 //     })
 //     .catch((error) => {
-//         console.error("Error:", error);
-//     })
-//     .finally(() => {
-//         console.log("Finished fetching user data.");
-//     }); 
+//         console.error(error);
+//         console.log("This is inside the .catch() block, which runs when the promise is rejected.");
+//         console.log("ST4");
+//     });

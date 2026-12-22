@@ -82,7 +82,7 @@ promiseChaining
         console.log(message);
         return new Promise((resolve, reject) => {
             setTimeout(() => {
-                reject("Promise Chaining 2 resolved");
+                resolve("Promise Chaining 2 resolved");
             }, 2000);
         });
     })
